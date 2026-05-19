@@ -1,0 +1,63 @@
+{
+  "users": [
+    {
+      "name": "Admin User",
+      "email": "admin@example.com",
+      "role": "admin",
+      "status": "active"
+    },
+    {
+      "name": "Demo User",
+      "email": "user@example.com",
+      "role": "user",
+      "status": "active"
+    }
+  ],
+  "expense_items": [
+    {
+      "title": "Groceries",
+      "category": "Food",
+      "amount": 85.5,
+      "date": "2026-05-19",
+      "note": "Weekly supermarket shopping"
+    },
+    {
+      "title": "Train ticket",
+      "category": "Transport",
+      "amount": 18,
+      "date": "2026-05-19",
+      "note": "Trip to campus"
+    },
+    {
+      "title": "Textbook",
+      "category": "Study",
+      "amount": 45,
+      "date": "2026-05-19",
+      "note": "Course reading material"
+    }
+  ],
+  "budgets": [
+    {
+      "month": "2026-05",
+      "category": "Food",
+      "limit": 450
+    },
+    {
+      "month": "2026-05",
+      "category": "Transport",
+      "limit": 180
+    }
+  ],
+  "user_activities": [
+    {
+      "action": "LOGIN",
+      "entity": "User",
+      "details": "User logged in"
+    },
+    {
+      "action": "CREATE",
+      "entity": "ExpenseItem",
+      "details": "Demo expenses created"
+    }
+  ]
+}
